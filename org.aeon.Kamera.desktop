@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kamera
+Comment=Ön ve arka kamerayla fotoğraf çek
+Exec=python3 /usr/local/lib/aeon/kamera.py
+Icon=camera-photo
+Categories=AudioVideo;Graphics;
+StartupWMClass=org.aeon.Kamera

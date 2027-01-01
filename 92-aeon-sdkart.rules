@@ -1,0 +1,2 @@
+# the SD card slot is not an internal disk: the person at the screen may mount it without the administrator password
+SUBSYSTEM=="block", KERNEL=="mmcblk*", ENV{UDISKS_SYSTEM}="0"

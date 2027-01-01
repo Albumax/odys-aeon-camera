@@ -1,0 +1,2 @@
+# the camera program chooses the sensor (0 rear, 1 front)
+ACTION=="add", SUBSYSTEM=="module", KERNEL=="gc2035", RUN+="/bin/sh -c 'chgrp video /sys/module/gc2035/parameters/camera; chmod 664 /sys/module/gc2035/parameters/camera'"
