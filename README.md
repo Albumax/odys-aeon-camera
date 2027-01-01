@@ -12,10 +12,10 @@ A Linux driver for the GalaxyCore **GC2035** sensor and a simple camera app for 
 
 | File | Purpose |
 |---|---|
-| `gc2035.c`, `gc2035_tablo.h` | Sensor driver and register tables |
-| `kamera.py` | The app: live view, photo, video, camera switch (GTK 3, GStreamer, Turkish interface) |
+| `gc2035.c`, `gc2035_table.h` | Sensor driver and register tables |
+| `camera.py` | The app: live view, photo, video, camera switch (GTK 3, GStreamer, Turkish interface) |
 | `*.rules` | udev rules for camera and SD card access |
-| `sinama/` | Test scripts |
+| `tests/` | Test scripts |
 
 The driver needs the RK3066 camera interface patches from [odys-aeon-kernel](https://github.com/Albumax/odys-aeon-kernel).
 

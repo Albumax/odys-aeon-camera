@@ -18,7 +18,7 @@
 #include <media/v4l2-fwnode.h>
 #include <media/v4l2-subdev.h>
 
-#include "gc2035_tablo.h"
+#include "gc2035_table.h"
 
 #define GC2035_CHIP_ID_H	0xf0
 #define GC2035_CHIP_ID_L	0xf1
